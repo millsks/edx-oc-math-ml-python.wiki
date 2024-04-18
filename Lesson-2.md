@@ -1,5 +1,4 @@
 # Exponentials, Radicals, and Logarithms
-
 - Exponents: Any number raised by a specific value.
 ``` math
 3 \times 3 \times 3 = 27 = 3^3
@@ -23,7 +22,6 @@
 1. To divide exponentials it is the opposite of multiplication. You will divide the coefficients and subtract the exponents. $`6x^5 \div 3x^2 = 2x^3`$
 
 # Polynomials
-
 - Polynomials (_many terms_) - an expression that contains constants, variables with coefficients, and exponentials with a positive exponents.
 - The term can be combined using any arithmetic operation other than division by a variable.
 - Polynomials are expressed in "standard form".
@@ -32,3 +30,20 @@
   - Constants
 - Be sure to carry over the preceding sign for a term when reordering.
 - $`6 + 4x - 3x^2`$ can be rewritten in standard form as $`-3x^2 + 4x + 6`$.
+
+## Polynomial Operations
+1. Addition/Subtraction - add or subtract the like terms
+    - exponents with exponents
+    - non-exponent variables with non-exponent variables
+    - constants with constants
+
+2. Multiplication - multiply each term in in the first expression with each term in the second expression.
+   ![image](https://github.com/millsks/edx-oc-math-ml-python/assets/35641675/2bb01c0c-c8d9-4553-a7e6-5fa1ae1f57ca)
+
+3. Division
+     - Simple - divide the polynomial by a single term expression (_monomial_) and convert each term into a fraction followed by simplification to determine the answer.<br/>
+      ![image](https://github.com/millsks/edx-oc-math-ml-python/assets/35641675/9d4116d7-1959-408e-9a75-4121c14c0021)
+     - Complex - use long division.<br/>
+       ![image](https://github.com/millsks/edx-oc-math-ml-python/assets/35641675/37bd6441-6d44-4c89-91c7-3afc018c27c2)
+
+       
