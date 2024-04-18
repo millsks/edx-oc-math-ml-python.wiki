@@ -21,3 +21,14 @@
 1. When we add or subtract terms of the same power, we just need to add and/or subtract the coefficients. $`x^2 + 3x^2 = 4x^2`$
 1. To multiply exponentials, just multiply the coefficients as you normally would, and then add the exponents. $`2x^3 \times 4x^2 = 8x^5`$
 1. To divide exponentials it is the opposite of multiplication. You will divide the coefficients and subtract the exponents. $`6x^5 \div 3x^2 = 2x^3`$
+
+# Polynomials
+
+- Polynomials (_many terms_) - an expression that contains constants, variables with coefficients, and exponentials with a positive exponents.
+- The term can be combined using any arithmetic operation other than division by a variable.
+- Polynomials are expressed in "standard form".
+  - Exponentials first order from highest to lowest exponent
+  - Non-exponential variables
+  - Constants
+- Be sure to carry over the preceding sign for a term when reordering.
+- $`6 + 4x - 3x^2`$ can be rewritten in standard form as $`-3x^2 + 4x + 6`$.
