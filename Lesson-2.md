@@ -46,4 +46,15 @@
      - Complex - use long division.<br/>
        ![image](https://github.com/millsks/edx-oc-math-ml-python/assets/35641675/37bd6441-6d44-4c89-91c7-3afc018c27c2)
 
-       
+# Factorization
+Factorization is the process of restating an expression as the product of multiple expressions
+
+```
+1 x 6 = 6
+2 x 3 = 6
+```
+```
+1 x 12 = 12
+2 x 6 = 12
+3 x 4 = 12
+```
