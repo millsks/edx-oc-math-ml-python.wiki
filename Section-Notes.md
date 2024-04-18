@@ -1,6 +1,6 @@
 # Lesson 1
 
-## Slope
+## Slope and Intercept
 
 Linear equations describe lines on a graph. The x-intercept is where the line crosses the x-axis, and the y-intercept is where it crosses the y-axis. To find these points, we set either x or y to 0 in the equation. The slope of the line is how much it goes up or down as we move along it. We can use two points on the line to calculate this slope. The equation can be rearranged into slope-intercept form, which includes all the information needed to draw the line.
 
