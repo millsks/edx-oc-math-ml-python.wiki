@@ -1,6 +1,4 @@
-# Lesson 1
-
-## Slope and Intercept
+# Slope and Intercept
 
 Linear equations describe lines on a graph. The x-intercept is where the line crosses the x-axis, and the y-intercept is where it crosses the y-axis. To find these points, we set either x or y to 0 in the equation. The slope of the line is how much it goes up or down as we move along it. We can use two points on the line to calculate this slope. The equation can be rearranged into slope-intercept form, which includes all the information needed to draw the line.
 
@@ -20,7 +18,7 @@ Linear equations describe lines on a graph. The x-intercept is where the line cr
 
 <img src="https://github.com/millsks/edx-oc-math-ml-python/assets/35641675/9a96e2a1-648e-4b7d-8c80-e9787848057f" width="50%" />
 
-## Systems of Equations
+# Systems of Equations
 x = apples
 y = oranges
 
