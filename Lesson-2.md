@@ -14,6 +14,8 @@
 ``` math
 4^x = log_4(16) = 2
 ```
+- Common logarithm: exponential of the number in base 10 written with just log. So $`log(1000)`$ is the same thing as $`log_10(1000)`$
+- Natural log: exponention of a number for base _e_, where e is a constant with the approximate value _2.718_. The natural log is sometimes written shorthand as _ln_. $` log_e(64) = ln(64) = 4.1589`$
 
 ## Rules for working with exponential values
 1. When we add or subtract terms of the same power, we just need to add and/or subtract the coefficients. $`x^2 + 3x^2 = 4x^2`$
