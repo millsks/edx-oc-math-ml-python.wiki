@@ -86,4 +86,8 @@ Factoring and finding the GCF can be helpful in manipulating expressions and equ
 ## Factoring Squares
 Factoring can be used to simplify expressions with squared values. By using the difference of squares technique, you can rewrite equations and remove exponents. Perfect squares are numbers multiplied by themselves, like 4 times 4 equals 16. The formula a plus b-squared equals a-squared plus b-squared plus 2ab is helpful for solving quadratic equations. By plugging in values for a and b, you can see that the formula holds true. In the end, both sides of the equation will be equal when using known values for a and b.
 
-$`(a + b)^2 = a^2 + b^2 + 2ab`$
+$`(a + b)^2 = a^2 + b^2 + 2ab`$<br/>
+$`a=2, b=3`$<br/>
+$`(2 + 3)^2 = 2^2 + 3^2 + (2\cdot{2}\cdot{3})`$<br/>
+$`5^2 = 4 + 9 + 12`$<br/>
+$`25 = 25`$<br/>
