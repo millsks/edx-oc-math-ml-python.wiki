@@ -67,7 +67,7 @@ The GCF refers to the largest number that is a factor of two or more numbers. Fo
 | 1     | 1      |     |
 | 2     |        |     |
 | **3** | **3**  | x   |
-|       |        |     |
+| --     | --    |     |
 |       | 5      |     |
 
 For variable expressions the approach is similar.  You would look for the GCF for the coefficient followed by the variable.
