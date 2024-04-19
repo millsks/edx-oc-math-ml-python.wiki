@@ -58,3 +58,27 @@ Factorization is the process of restating an expression as the product of multip
 2 x 6 = 12
 3 x 4 = 12
 ```
+
+## Greatest Common Factor (GCF)
+The GCF refers to the largest number that is a factor of two or more numbers. For example, when looking at the factors of 6 and 15 you will find that 3 is the largest number that both 6 and 15 have in common. So we say that 3 is the GCF for 6 and 15.
+
+| $`6`$ | $`15`$ | GCF |
+|-------|--------|-----|
+| 1     | 1      |     |
+| 2     |        |     |
+| **3** | **3**  | x   |
+|       |        |     |
+|       | 5      |     |
+
+For variable expressions the approach is similar.  You would look for the GCF for the coefficient followed by the variable.
+
+
+| $`12x`$ | $`20x^2`$ | GCF |
+|---------|-----------|-----|
+| 1       | 1         |     |
+| 2       | 2         |     |
+| 3       |           |     |
+| 4x      | 4x        | x   |
+
+
+Factoring and finding the GCF can be helpful in manipulating expressions and equations. For example, the equation $`9x + 12y`$ has 3 has its GCF. We can use the distributive property and rewrite it as $`3(3x + 4y)`$.
