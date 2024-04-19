@@ -91,3 +91,7 @@ $`a=2, b=3`$<br/>
 $`(2 + 3)^2 = 2^2 + 3^2 + (2\cdot{2}\cdot{3})`$<br/>
 $`5^2 = 4 + 9 + 12`$<br/>
 $`25 = 25`$<br/>
+
+# Quadratic Equations and Functions
+
+## Intro to Quadratic Equations
