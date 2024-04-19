@@ -82,3 +82,8 @@ For variable expressions the approach is similar.  You would look for the GCF fo
 
 
 Factoring and finding the GCF can be helpful in manipulating expressions and equations. For example, the equation $`9x + 12y`$ has 3 has its GCF. We can use the distributive property and rewrite it as $`3(3x + 4y)`$.
+
+## Factoring Squares
+Factoring can be used to simplify expressions with squared values. By using the difference of squares technique, you can rewrite equations and remove exponents. Perfect squares are numbers multiplied by themselves, like 4 times 4 equals 16. The formula a plus b-squared equals a-squared plus b-squared plus 2ab is helpful for solving quadratic equations. By plugging in values for a and b, you can see that the formula holds true. In the end, both sides of the equation will be equal when using known values for a and b.
+
+$`(a + b)^2 = a^2 + b^2 + 2ab`$
