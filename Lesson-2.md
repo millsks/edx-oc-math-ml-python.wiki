@@ -97,6 +97,8 @@ $`25 = 25`$<br/>
 ## Intro to Quadratic Equations
 Quadratic equations have squared terms and form parabolas when graphed. The highest order term determines if the parabola opens up or down. The vertex is where the parabola reaches its maximum or minimum y value, located on the line of symmetry. A parabola can have two x-intercepts where it crosses the x-axis, or none at all. Each y value corresponds to two x values equidistant from the line of symmetry.
 
+The standard form of a quadratic equation is written as $`y = ax^2 + bx +c`$.
+
 ### Positive exponent &rarr; Parabola open at the top
 ![image](https://github.com/millsks/edx-oc-math-ml-python/assets/35641675/2270d072-dd95-4bbf-9c28-fa933a98dac7)
 
