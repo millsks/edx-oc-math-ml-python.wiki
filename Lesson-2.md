@@ -104,3 +104,27 @@ The standard form of a quadratic equation is written as $`y = ax^2 + bx +c`$.
 
 ### Negative exponent &rarr; Parabola open at the bottom
 ![image](https://github.com/millsks/edx-oc-math-ml-python/assets/35641675/feac1c79-ea09-4e72-b8f1-91b4daf88b50)
+
+# Functions
+Functions are like machines that take an input and give one output. For example, a function called f adds 2 to the input x. Another function called g divides 10 by x, but it's undefined when x is 0. The set of numbers where a function is defined is called its domain. Function h squares the input x, always giving a non-negative result. The possible outputs for h are all real numbers greater than or equal to 0.
+
+## Example 1
+**Informal**<br/>
+![image](https://github.com/millsks/edx-oc-math-ml-python/assets/35641675/1f02641a-75de-4264-acd3-0192bd0e5ae6)
+
+**Formal**<br/>
+![image](https://github.com/millsks/edx-oc-math-ml-python/assets/35641675/458fafd7-d966-41fc-9da0-f28a57b1e5ce)
+
+**Graph Representation**<br/>
+![image](https://github.com/millsks/edx-oc-math-ml-python/assets/35641675/d5d32393-155e-4a31-a953-2e61831fa5e8)
+
+## Example 2
+**Informal**<br/>
+![image](https://github.com/millsks/edx-oc-math-ml-python/assets/35641675/3391e78b-6cb4-4e50-b862-d2ab5c1955aa)
+
+**Formal**<br/>
+![image](https://github.com/millsks/edx-oc-math-ml-python/assets/35641675/f3c0cc38-5864-4e44-98b9-63bcd81d8c1f)
+
+**Graph Representation**<br/>
+![image](https://github.com/millsks/edx-oc-math-ml-python/assets/35641675/1d56ae0a-f867-4d3a-945b-5f84dcff7a1c)
+
